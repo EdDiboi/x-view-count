@@ -2,6 +2,11 @@
 
 Brings back the view count on X (Twitter) posts.
 
+<p>
+  <img src="images/before.png" width="49%" alt="Before">
+  <img src="images/after.png" width="49%" alt="After">
+</p>
+
 ## Install
 
 1. Download this repo.
